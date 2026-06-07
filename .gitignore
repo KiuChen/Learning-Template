@@ -1,0 +1,39 @@
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Icon?
+
+# macOS folders
+.Spotlight-V100
+.Trashes
+.fseventsd
+
+# macOS backup/archive artifacts
+*.icloud
+*.sb-*
+*.bak
+*.backup
+*~
+
+# IDE
+.idea/
+*.iml
+
+# Build outputs
+target/
+build/
+dist/
+out/
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.*
+
+# OS/editor temp files
+*.swp
+*.swo
+*.tmp
